@@ -12,9 +12,9 @@ parts:
       - file: GeneralInfo/datasets
       - file: GeneralInfo/graduation_requirements
       - file: GeneralInfo/FAQ
-  # - caption: Graduates
-  #   chapters:
-  #     - file: Graduates/graduates
+  - caption: Graduates
+    chapters:
+      - file: Graduates/graduates
   #     - file: Graduates/projects
   #     - file: Graduates/activities
   - caption: Prerequisites
@@ -88,7 +88,7 @@ parts:
       - file: Fundamentals/IntroToModeling/modeling_part2_poly_overfit_regularization
       - file: Fundamentals/IntroToModeling/modeling_part3_data_splitting
       - file: Fundamentals/IntroToModeling/modeling_outro
-    
+
   - caption: Dimensionality Reduction (Week 2)
     chapters:
       - file: Fundamentals/DimensionalityReduction/dim_reduct_intro
