@@ -143,16 +143,136 @@
             </a>
         </div>
     </div>
-    <!-- <div class="col">
+    <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@wsetthawong/task-trained-continuous-time-recurrent-neural-network-of-working-memory-attraction-and-repulsion-8e8005863a29?sharedUserId=wsetthawong" target="_blank">
+                <img src="/img-projects/2026-projects/WipuS.png" class="card-img-top" alt="Wipu Setthawong">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Task trained continuous time Recurrent Neural Network of working memory attraction and repulsion bias
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Wipu Setthawong
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@peerapatsetsuk15/does-the-time-window-effect-of-engram-allocation-occur-in-neural-networks-3870098a5264?sharedUserId=peerapatsetsuk15" target="_blank">
+                <img src="/img-projects/2026-projects/PeerapatS.png" class="card-img-top" alt="Peerapat Setsuk">
+                <div class="card-body">
+                    <p class="card-text">
+                        Does the time-window effect of engram allocation occur in neural networks?
+                    </p>
+                    <p class="card-text">
+                        Author: Peerapat Setsuk
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@chaloemchai.ai/eeg-based-user-emotion-prediction-for-emotional-context-in-large-language-models-2dfd162f6112" target="_blank">
+                <img src="/img-projects/2026-projects/ChaloemchaiA.png" class="card-img-top" alt="Chaloemchai Aintharaphithak">
+                <div class="card-body">
+                    <p class="card-text">
+                        EEG-Based User Emotion Prediction for Emotional Context in Large Language Models
+                    </p>
+                    <p class="card-text">
+                        Author: Chaloemchai Aintharaphithak
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@peakpantath/utilizing-cdr-sb-as-a-clinical-cut-off-for-dementia-diagnosis-and-staging-by-utilizing-adni1-7594163426cd?sharedUserId=peakpantath" target="_blank">
+                <img src="/img-projects/2026-projects/PantathJ.png" class="card-img-top" alt="Pantath Jaengbunjurdwong">
+                <div class="card-body">
+                    <p class="card-text">
+                        Utilizing CDR-SB as a clinical cut-off for dementia diagnosis and staging by utilizing ADNI1 dataset
+                    </p>
+                    <p class="card-text">
+                        Author: Pantath Jaengbunjurdwong
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@gongpopp/neuronudge-learning-from-drug-adjustments-0cc8c02acde5" target="_blank">
+                <img src="/img-projects/2026-projects/GongpopJ.png" class="card-img-top" alt="Gongpop Jaikla">
+                <div class="card-body">
+                    <p class="card-text">
+                        NeuroNudge - Learning from drug adjustments
+                    </p>
+                    <p class="card-text">
+                        Author: Gongpop Jaikla
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@navin092546/finding-the-core-of-medical-student-distress-with-pca-and-k-means-054221a6c0d0?sharedUserId=navin092546" target="_blank">
+                <img src="/img-projects/2026-projects/NatthaphatA_JinR.png" class="card-img-top" alt="Natthaphat Apithambaiboon and Jin Rushchano">
+                <div class="card-body">
+                    <p class="card-text">
+                        Exploratory Item Reduction of Four Depression, Anxiety, Burnout and Quality-of-Life Instruments in Medical Students Using Principal Component Analysis and Clustering
+                    </p>
+                    <p class="card-text">
+                        Author: Natthaphat Apithambaiboon and Jin Rushchano
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@teamtea8888/bianca-vs-3d-u-net-what-i-learned-from-benchmarking-white-matter-hyperintensity-segmentation-ce5a200100ac" target="_blank">
+                <img src="/img-projects/2026-projects/TheeratchC.webp" class="card-img-top" alt="Theeratch Chomchuenjit">
+                <div class="card-body">
+                    <p class="card-text">
+                        Comparative Evaluation of BIANCA and U-Net for WMH segmentation and Fazekas Classification
+                    </p>
+                    <p class="card-text">
+                        Author: Theeratch Chomchuenjit
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@luvlubb/%E0%B8%AB%E0%B8%A1%E0%B8%AD%E0%B8%A3%E0%B8%B1%E0%B8%87%E0%B8%AA%E0%B8%B5%E0%B8%A5%E0%B8%AD%E0%B8%87%E0%B8%9E%E0%B8%B1%E0%B8%92%E0%B8%99%E0%B8%B2%E0%B9%82%E0%B8%A1%E0%B9%80%E0%B8%94%E0%B8%A5%E0%B8%8A%E0%B9%88%E0%B8%A7%E0%B8%A2%E0%B8%AD%E0%B9%88%E0%B8%B2%E0%B8%99-ct-12-%E0%B8%AA%E0%B8%B1%E0%B8%9B%E0%B8%94%E0%B8%B2%E0%B8%AB%E0%B9%8C%E0%B9%83%E0%B8%99-brain-code-camp-2026-b3815f2ec0a3" target="_blank">
+                <img src="/img-projects/2026-projects/VeerakanS.png" class="card-img-top" alt="Veerakan Sinthaveelertmongkol">
+                <div class="card-body">
+                    <p class="card-text">
+                        Optimizing diagnostic performance of screening and triage intracerebral hemorrhage, using CNN and conventional machine learning
+                    </p>
+                    <p class="card-text">
+                        Author: Veerakan Sinthaveelertmongkol
+                    </p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="col">
+        <div class="card project-image-container">
+            <a href="https://medium.com/@mackerelkung/do-adhd-brains-wire-differently-fmri-may-give-us-clues-1e7be519d0a2?sharedUserId=mackerelkung" target="_blank">
+                <img src="/img-projects/2026-projects/AiyadolC.png" class="card-img-top" alt="Aiyadol Chaipatpanich">
+                <div class="card-body">
+                    <p class="card-text">
+                        Predictive Modeling of Attention-Deficit/Hyperactivity Disorder using Logistic Regression on Resting-State fMRI Connectivity
+                    </p>
+                    <p class="card-text">
+                        Author: Aiyadol Chaipatpanich
                     </p>
                 </div>
             </a>
@@ -443,139 +563,4 @@
             </a>
         </div>
     </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div> -->
 </div>
