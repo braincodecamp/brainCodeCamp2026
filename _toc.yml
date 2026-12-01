@@ -15,7 +15,7 @@ parts:
   - caption: Graduates
     chapters:
       - file: Graduates/graduates
-  #     - file: Graduates/projects
+      - file: Graduates/projects
   #     - file: Graduates/activities
   - caption: Prerequisites
     chapters:
