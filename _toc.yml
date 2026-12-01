@@ -16,7 +16,7 @@ parts:
     chapters:
       - file: Graduates/graduates
       - file: Graduates/projects
-  #     - file: Graduates/activities
+      - file: Graduates/activities
   - caption: Prerequisites
     chapters:
       - file: Prereqs/BrainBuildingBlocks/BBB
