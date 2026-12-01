@@ -460,14 +460,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@chayadachayadaw31/neural-consistency-index-can-the-consistency-of-brain-activity-tell-us-how-well-a-bci-will-work-814ec90f2578?sharedUserId=chayadachayadaw31" target="_blank">
+                <img src="/img-projects/2026-projects/ChayadaJ.png" class="card-img-top" alt="Chayada Jirajariyavech">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Neural Consistency Index: Can the Consistency of Brain Activity Tell Us How Well a BCI Will Work?
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Chayada Jirajariyavech
                     </p>
                 </div>
             </a>
@@ -475,14 +475,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@whaseley9/focal-seizure-detection-via-wearable-signals-31e9aeb89417" target="_blank">
+                <img src="/img-projects/2026-projects/JiratH.webp" class="card-img-top" alt="Jirat Wenlock Haseley">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Focal Seizure Detection via Wearable Signals
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Jirat Wenlock Haseley
                     </p>
                 </div>
             </a>
@@ -490,14 +490,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@nawisarasiriprasert/moral-conviction-conformity-and-the-brain-reproducing-and-reanalysing-yoder-decety-2022-b0866b8f7802?sharedUserId=nawisarasiriprasert" target="_blank">
+                <img src="/img-projects/2026-projects/NawisaraS.webp" class="card-img-top" alt="Nawisara Siriprasert">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Reproducing and Reanalysing Yoder & Decety (2022): Moral Conviction, Conformity and the Early Brain Response
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Nawisara Siriprasert
                     </p>
                 </div>
             </a>
@@ -505,14 +505,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@fifa.yanakorn/one-network-that-can-be-both-generative-and-discriminative-predictive-coding-953cc2814ec8" target="_blank">
+                <img src="/img-projects/2026-projects/YanakornT.webp" class="card-img-top" alt="Yanakorn Tangprakhon">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        One Network That Can Be Both Generative and Discriminative: Predictive Coding
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Yanakorn Tangprakhon
                     </p>
                 </div>
             </a>
@@ -520,44 +520,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://r-ming-t.github.io/RiskPredictorBCC2026.html" target="_blank">
+                <img src="/img-projects/2026-projects/RujiraT.webp" class="card-img-top" alt="Rujira Tananchayakul">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Risk Predictor for Progression of Alzheimer's Disease and Dementia
                     </p>
                     <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
-                    </p>
-                </div>
-            </a>
-        </div>
-    </div>
-    <div class="col">
-        <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
-                <div class="card-body">
-                    <p class="card-text">
-                        a
-                    </p>
-                    <p class="card-text">
-                        Author: 
+                        Author: Rujira Tananchayakul
                     </p>
                 </div>
             </a>
