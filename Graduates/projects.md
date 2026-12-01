@@ -280,14 +280,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@napatjoijinda888/integrating-eeg-signals-and-in-game-behaviour-for-analyzing-response-consistency-and-classifying-79adf99e62dd?sharedUserId=napatjoijinda888" target="_blank">
+                <img src="/img-projects/2026-projects/NapatJ.webp" class="card-img-top" alt="Napat Joijinda">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Integrating EEG Signals and In-Game Behaviour for Analyzing Response Consistency and Classifying ADHD
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Napat Joijinda
                     </p>
                 </div>
             </a>
@@ -295,14 +295,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@anawatbumroongsri/benchmarking-eeg-feature-domains-for-cross-subject-emotion-generalization-fe21dc290e84" target="_blank">
+                <img src="/img-projects/2026-projects/AnawatB.webp" class="card-img-top" alt="Anawat Bumroongsri">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Benchmarking EEG Feature Domains for Cross-Subject Emotion Generalization
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Anawat Bumroongsri
                     </p>
                 </div>
             </a>
@@ -310,14 +310,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://jajakarntima29-choo.github.io/EEG-Based-Emotion-Classification-Using-the-GAMEEMO-Dataset-A-Reproduction-and-Evaluation-Study/2026/11/02/eeg-emotion-classification/" target="_blank">
+                <img src="/img-projects/2026-projects/KarntimaC.webp" class="card-img-top" alt="Karntima Choojangwhang">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        EEG-Based-Emotion-Classification-Using-the-GAMEEMO-Dataset-A-Reproduction-and-Evaluation-Study
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Karntima Choojangwhang
                     </p>
                 </div>
             </a>
@@ -325,14 +325,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://jirakitt46.github.io/Two-Ways-to-Be-Wrong-How-CNNs-and-Vision-Transformers-Fail-Differently/" target="_blank">
+                <img src="/img-projects/2026-projects/JirakittC.png" class="card-img-top" alt="Jirakitt Chojaimeesuk">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        On the Architectural Dependency of First-Encounter Out-of-Distribution Recognition Failures in Deep Neural Networks
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Jirakitt Chojaimeesuk
                     </p>
                 </div>
             </a>
@@ -340,14 +340,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://orachapron.github.io/arousal-prediction/" target="_blank">
+                <img src="/img-projects/2026-projects/OrachapronT.png" class="card-img-top" alt="Orachapron Techasin">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Arousal Prediction and Monitoring System for Panic Disorder Patients
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Orachapron Techasin
                     </p>
                 </div>
             </a>
@@ -355,14 +355,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@pudisstanmuang/eeg-channel-reduction-for-inner-speech-classification-a-comparison-of-scratch-and-pretrained-73e64d92e428" target="_blank">
+                <img src="/img-projects/2026-projects/PudisS.webp" class="card-img-top" alt="Pudis Stanmuang">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        EEG Channel Reduction for Inner Speech Classification: A Comparison of Scratch and Pretrained Models
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Pudis Stanmuang
                     </p>
                 </div>
             </a>
