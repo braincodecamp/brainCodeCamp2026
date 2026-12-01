@@ -370,14 +370,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@nantakorn.nac/distinguishing-seizure-activity-from-eeg-artifacts-toward-more-reliable-eeg-interpretation-3abae63e2a8d?sharedUserId=nantakorn.nac" target="_blank">
+                <img src="/img-projects/2026-projects/NantakornN.webp" class="card-img-top" alt="Nantakorn Necamanurak">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Distinguishing Seizure Activity from EEG Artifacts Toward More Reliable EEG Interpretation
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Nantakorn Necamanurak
                     </p>
                 </div>
             </a>
@@ -385,14 +385,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://mingrath1.github.io/bcc/" target="_blank">
+                <img src="/img-projects/2026-projects/MingrathM.png" class="card-img-top" alt="Mingrath Mekavichai">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Predicting MCI to Alzheimer's with the data Thai clinics really have
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Mingrath Mekavichai
                     </p>
                 </div>
             </a>
@@ -400,14 +400,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@watcharin.unw/eeg-in-moral-conviction-spatiotemporal-neural-dynamics-across-social-contexts-567eba23b5f5?sharedUserId=watcharin.unw" target="_blank">
+                <img src="/img-projects/2026-projects/WatcharinU.png" class="card-img-top" alt="Watcharin Unwet">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        EEG in Moral Conviction: Spatiotemporal Neural Dynamics across Social Contexts
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Watcharin Unwet
                     </p>
                 </div>
             </a>
@@ -415,14 +415,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://tiger-abcdef.github.io/BrainCode101-Autism-prediction-using-brain-functional-connectivity/" target="_blank">
+                <img src="/img-projects/2026-projects/WatthanonB.png" class="card-img-top" alt="Watthanon Boonyapakorn">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Autism Prediction from Brain Functional Connectivity
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Watthanon Boonyapakorn
                     </p>
                 </div>
             </a>
@@ -430,14 +430,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@wijitra.sing/exploratory-of-eeg-markers-for-pleasantness-olfactory-stimuli-70dcd90848f1?sharedUserId=wijitra.sing" target="_blank">
+                <img src="/img-projects/2026-projects/WijitraS.png" class="card-img-top" alt="Wijitra Singrachu">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Exploratory of EEG Markers for Pleasantness Olfactory Stimuli
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Wijitra Singrachu
                     </p>
                 </div>
             </a>
@@ -445,14 +445,14 @@
     </div>
     <div class="col">
         <div class="card project-image-container">
-            <a href="" target="_blank">
-                <img src="/img-projects/2026-projects/" class="card-img-top" alt="">
+            <a href="https://medium.com/@suwapich43989/detecting-acute-sleep-deprivation-with-random-forest-and-metabolomic-biomarkers-00fcfeca0510" target="_blank">
+                <img src="/img-projects/2026-projects/SuwapichM.jpg" class="card-img-top" alt="Suwapich Malarat">
                 <div class="card-body">
                     <p class="card-text">
-                        a
+                        Detecting Acute Sleep Deprivation with Random Forest and Metabolomic Biomarkers
                     </p>
                     <p class="card-text">
-                        Author: 
+                        Author: Suwapich Malarat
                     </p>
                 </div>
             </a>
